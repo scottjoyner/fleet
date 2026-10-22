@@ -13,3 +13,10 @@ Do not place device credentials, private network topology, access tokens, or liv
 ## Missing setup details
 
 Add an inventory of tracked paths, the intended entry point, required permissions, non-destructive validation, and documented integration tests once independently confirmed.
+
+## Repository links
+
+- [Browse the default-branch files](https://github.com/scottjoyner/fleet/tree/main)
+- [Review repository history](https://github.com/scottjoyner/fleet/commits/main)
+
+These links refer to this checkout and do not constitute build or deployment verification.
